@@ -1,4 +1,4 @@
-### sign in
+### sign in (password field appears after email is entered)
 ![alt sign in](https://i.ibb.co/vPT553y/Screenshot-2023-04-18-at-5-53-14-PM.png)
 
 ### sign up
