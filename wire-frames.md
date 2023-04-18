@@ -1,3 +1,8 @@
-![alt](https://i.ibb.co/c3mrH6t/Screenshot-2023-04-18-at-12-23-28-PM.png)
+### Home page
+![alt home page](https://i.ibb.co/c3mrH6t/Screenshot-2023-04-18-at-12-23-28-PM.png)
 
-![alt](https://i.ibb.co/djTjCLC/Screenshot-2023-04-18-at-12-23-37-PM.png)
+### Upload Video Page
+![alt video upload](https://i.ibb.co/djTjCLC/Screenshot-2023-04-18-at-12-23-37-PM.png)
+
+### Comment Page
+![alt comment](https://i.ibb.co/P1B3Pvr/Screenshot-2023-04-18-at-1-48-02-PM.png)
