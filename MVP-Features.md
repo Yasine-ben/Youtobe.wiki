@@ -21,3 +21,20 @@
 ### likes
 * logged in users may like videos
 * logged in users may remove video likes
+
+### playlists
+* users may search for playlists
+* logged in users may make playlists by adding individual videos to a playlist 
+* logged in users may remove or add videos to playlist (update)
+* logged in users may completely delete their own playlist
+
+### comment replies
+* users may view replies to comments
+* logged in users may reply to existing comments
+* logged in users may delete their own replies to comments
+* logged in users may update their own replies to comments
+
+### subscriptions
+* logged in users can view a list of recent videos from subscribed accounts
+* logged in users may subscribe to accounts
+* logged in users may un-subscribe to accounts 
