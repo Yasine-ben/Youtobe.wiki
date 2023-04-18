@@ -5,4 +5,4 @@
 ![alt video upload](https://i.ibb.co/djTjCLC/Screenshot-2023-04-18-at-12-23-37-PM.png)
 
 ### Comment Page
-![alt comment](https://i.ibb.co/P1B3Pvr/Screenshot-2023-04-18-at-1-48-02-PM.png)
+![alt comment](https://i.ibb.co/M9PhjMN/Screenshot-2023-04-18-at-5-47-47-PM.png)
