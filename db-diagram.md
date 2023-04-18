@@ -1,0 +1,1 @@
+![db schema](https://i.ibb.co/qNXxtks/Screenshot-2023-04-18-at-1-41-51-PM.png)
