@@ -1,3 +1,9 @@
+### Sign up
+* as a user i want to sign up, so i click the top right button to select sign up and enter my details so i may upload and interact with videos
+
+### sign in
+* as a user i want to sign in to my existing account to edit my existing posts and view content at my leisure 
+
 ### Viewing videos
 * as a user i want to view the most recent videos
 
